@@ -62,37 +62,8 @@
 
 <br/>
 
-<!-- Featured Projects Cards -->
-### 🎀 Featured Creations
-
-<div align="center">
-
-| ✨ Project | 💡 What It Does | 🛠️ Built With | 🔗 Links |
-| :--- | :--- | :--- | :--- |
-| **Project One** | Short, crisp description of your flagship app | `React` `Node` `MongoDB` | [Live](https://smritigaur.vercel.app/) • [Code](https://github.com/YOUR_GITHUB_USERNAME) |
-| **Project Two** | Short, crisp description of your second build | `Express` `React` `Tailwind` | [Live](https://smritigaur.vercel.app/) • [Code](https://github.com/YOUR_GITHUB_USERNAME) |
-| **Project Three** | Short, crisp description of your third project | `JavaScript` `REST API` | [Live](https://smritigaur.vercel.app/) • [Code](https://github.com/YOUR_GITHUB_USERNAME) |
-
-</div>
-
-<br/>
 
 <!-- Analytics & LeetCode Dashboard -->
-<div align="center">
-  <h3>📊 Coding Activity & Stats</h3>
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=16161e&title_color=F472B6&icon_color=C084FC&text_color=e2e8f0" height="165"/>
-    &nbsp;
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=16161e&stroke=F472B6&ring=F472B6&fire=C084FC&currStreakLabel=F472B6&sideLabels=e2e8f0&dates=94a3b8" height="165"/>
-  </p>
-  <p>
-    <a href="https://leetcode.com/YOUR_LEETCODE_USERNAME" target="_blank">
-      <img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=catppuccinMocha&font=Quicksand&ext=heatmap" width="460"/>
-    </a>
-  </p>
-</div>
-
-<br/>
 
 <!-- Soft Aesthetic Wave Footer -->
 <p align="center">
